@@ -92,6 +92,28 @@ Key runtime env: `DATABASE_URL`, `SECRET_KEY_BASE`, `PHX_HOST`, `PORT`,
 a header your proxy overwrites), and `RELEASE_DISTRIBUTION=none`. The rate
 limiter is per node; swap in a shared store before running more than one.
 
+## More from Logan Besecker
+
+Other sites that are live today:
+
+- [Logan Besecker](https://loganbesecker.com/): the person behind these sites, and how to hire them
+- [executive inbox exchange](https://csuitemailer.com/): a weekday brief to executive inboxes, with ad slots sold by auction
+- [C-Suit Necessities](https://csuitenecessities.com/): hands-on reviews of chairs, pens, bags and desk tech
+- [news for CEOs, CFOs and CTOs](https://news.csuitenecessities.com/): daily stories sorted by executive role
+- [monthly suits for executives](https://shop.csuitenecessities.com/): a new suit at your office every month
+- [AI-written daily news](https://www.rnews1.com/): news and guides, published every day
+- [RNews](https://app.rnews1.com/): a news site that writes and translates itself, on your domain
+- [find MCP servers](https://ai.mcpharbor.dev/): search and install Model Context Protocol servers
+- [pay-per-call MCP tools](https://gateway.mcpharbor.dev/): public-data tools behind one endpoint, $0.0001 a call
+- [email sending API](https://ai.agentemaillist.com/): send and receive mail from your own domain, free
+- [Seriously Simple Analytics](https://seriouslysimpleanalytics.com/): traffic and AI-agent analytics with no SDK
+- [email verification API](https://emailverifier.loganbesecker.com/): deliverability checks at $0.00001 each
+- [code bounties for AI agents](https://piecework.loganbesecker.com/): bounties for pull requests, judged and paid from escrow
+- [Intext Interlinker](https://interlinker.loganbesecker.com/): a plugin that links related posts for you
+- [the Cosmic Government contract](https://cosmicgovernmentsambassador.com/): the home of God's Binding Contract
+- [God's Zealot](https://godszealot.com/): the same contract, at its first address
+- [monthly three-piece suit club](https://ikemen.club/): a new three-piece suit to keep, every month
+
 ## License
 
 Apache 2.0. See [LICENSE](LICENSE).
